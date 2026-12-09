@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JAVACO. POS</title>
+    <link rel="icon" type="image/png" href="JAVACO.png" />
+  </head>
+  <style>
+    .body {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+    }
+  </style>
+  <body class="body">
+    <h1>Book a Meeting</h1>
+    <br />
+
+    <form action="index.php" method="POST">
+      <label for="username">username:</label>
+      <input
+        type="text"
+        id="username"
+        placeholder="Juan Dela Cruz"
+        minlength="5"
+        maxlength="10"
+        required
+      /><br />
+
+      <label for="password">password:</label>
+      <input
+        type="text"
+        id="password"
+        placeholder="yourPasswordahh"
+        required
+      /><br />
+
+      <label for="email">email:</label>
+      <input
+        type="text"
+        id="email"
+        placeholder="your@email.com"
+        required
+      /><br />
+
+      <label for="client">client</label>
+      <input type="radio" name="title" id="client" />
+
+      <label for="student">student</label>
+      <input type="radio" name="title" id="student" /><br />
+
+      <label for="date" aria-required="true">date:</label>
+      <input type="date" id="date" /><br /><br />
+
+      <label for="message">message:</label>
+      <textarea id="message" rows="3" cols="25"></textarea><br />
+
+      <input type="reset" />
+      <input type="submit" />
+      <button><a href="headfoot.html">Back</a></button>
+    </form>
+  </body>
+</html>

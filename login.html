@@ -3,62 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JAVACO. POS</title>
-    <link rel="icon" type="image/png" href="JAVACO.png" />
+    <title>Book a Call</title>
+    <link rel="icon" type="image/png" href="images/JAVACO.png" />
   </head>
-  <style>
-    .body {
-      display: flex;
-      justify-content: center;
-      gap: 5px;
-    }
-  </style>
+
   <body class="body">
-    <h1>Book a Meeting</h1>
+    <header style="background-color: bisque; border: 1rem">
+      <h1 style="text-align: center; font-size: 4rem"><big>JAVACO.</big></h1>
+      <div style="display: flex; justify-content: center; gap: 2rem">
+        <a href="">About Us</a>
+        <a href="">Products</a>
+      </div>
+    </header>
     <br />
+    <main>
+      <div style="display: flex; justify-content: center">
+        <h1>Book a Meeting</h1>
+        <br />
+      </div>
+      <br />
 
-    <form action="index.php" method="POST">
-      <label for="username">username:</label>
-      <input
-        type="text"
-        id="username"
-        placeholder="Juan Dela Cruz"
-        minlength="5"
-        maxlength="10"
-        required
-      /><br />
+      <div
+        style="
+          display: flex;
+          justify-content: center;
+          border-radius: 10px;
+          border: 10px;
+          padding: 2px;
+        "
+      >
+        <form action="index.php" method="POST">
+          <label for="username">username:</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="Juan Dela Cruz"
+            minlength="5"
+            maxlength="10"
+            required
+          /><br />
 
-      <label for="password">password:</label>
-      <input
-        type="text"
-        id="password"
-        placeholder="yourPasswordahh"
-        required
-      /><br />
+          <label for="password">password:</label>
+          <input
+            type="text"
+            id="password"
+            placeholder="1234567"
+            required
+          /><br />
 
-      <label for="email">email:</label>
-      <input
-        type="text"
-        id="email"
-        placeholder="your@email.com"
-        required
-      /><br />
+          <label for="email">email:</label>
+          <input
+            type="text"
+            id="email"
+            placeholder="your@email.com"
+            required
+          /><br />
 
-      <label for="client">client</label>
-      <input type="radio" name="title" id="client" />
+          <label for="role">role:</label>
+          <label for="client">client</label>
+          <input type="radio" name="role" id="client" />
 
-      <label for="student">student</label>
-      <input type="radio" name="title" id="student" /><br />
+          <label for="student">student</label>
+          <input type="radio" name="role" id="student" /><br />
 
-      <label for="date" aria-required="true">date:</label>
-      <input type="date" id="date" /><br /><br />
+          <label for="date" aria-required="true">date:</label>
+          <input type="date" id="date" /><br /><br />
 
-      <label for="message">message:</label>
-      <textarea id="message" rows="3" cols="25"></textarea><br />
+          <label for="message">message:</label>
+          <textarea id="message" rows="3" cols="25"></textarea><br />
 
-      <input type="reset" />
-      <input type="submit" />
-      <button><a href="headfoot.html">Back</a></button>
-    </form>
+          <input type="reset" />
+          <input type="submit" />
+          <button><a href="headfoot.html">Back</a></button>
+        </form>
+      </div>
+    </main>
   </body>
 </html>

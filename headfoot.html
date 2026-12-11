@@ -19,52 +19,36 @@
     />
     <link rel="stylesheet" href="headfoot.css" />
   </head>
-  <body style="background-color: rgb(222, 208, 190)">
-    <header style="background-color: bisque; border: 1rem">
-      <h1
-        style="
-          text-align: center;
-          font-size: 4rem;
-          font-family: Encode Sans Semi Expanded;
-        "
-      >
-        <big>JAVACO.</big>
-      </h1>
-      <h3 style="text-align: center; font-family: Google Sans">
-        The new wave of business software.
-      </h3>
-      <div style="display: flex; justify-content: center; gap: 2rem">
-        <button class="headbutt">
-          <a href="login.html" style="font-family: Google Sans">Book a Call</a>
-        </button>
-        <button class="headbutt"><a href="aboutus.html">About Us</a></button>
-        <button class="headbutt"><a href="products.html">Products</a></button>
-      </div>
-      <br />
+  <body style="background-color: #1d1d1d; color: rgb(255, 241, 198)">
+    <header class="site-header">
+      <h1 class="logo">JAVACO.</h1>
+      <h3 class="tagline">The new wave of business software.</h3>
+      <nav class="nav-buttons" style="display: flex; justify-content: right">
+        <a href="login.html" class="headbutt">Book a Call</a>
+        <a href="aboutus.html" class="headbutt">About Us</a>
+        <a href="products.html" class="headbutt">Products</a>
+      </nav>
     </header>
     <main>
       <div id="MVP">
-        <h1 id="wwd" style="display: flex; justify-content: center">
-          Business software, AI integrated.
-        </h1>
-        <pre style="display: flex; justify-content: center">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
-        suscipit incidunt mollitia aliquam cupiditate repellendus nulla unde,
-        ratione dicta tempora, laborum alias facilis. Distinctio exercitationem
-        quas provident cumque libero dolores.
-      </pre
-        >
-        <style>
-          #pngpos {
-            display: flex;
-            justify-content: center;
-          }
-        </style>
+        <div style="display: flex; flex-direction: column; margin-right: 50px;">
+          <h1 id="wwd">Business software, AI integrated.</h1>
+          <span id="natlang">
+            Natural-Language Reports
+          </span>
+          <p id="par1">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
+          suscipit incidunt mollitia aliquam cupiditate repellendus nulla unde,
+          ratione dicta tempora, laborum alias facilis. Distinctio
+          exercitationem quas provident cumque libero dolores.
+          </p>
+        </div>
+
         <div id="pngpos">
           <img src="images/SAMPLEPOS.png" height="150px" />
         </div>
+        </div>
         <br />
-        <hr />
         <h1 id="offer" style="display: flex; justify-content: center">
           Financial Reports, all available in one chatbox.
         </h1>
@@ -84,7 +68,6 @@
         </div>
         <br />
         <br />
-        <hr />
 
         <div
           style="display: flex; justify-content: center; gap: 10px"
@@ -105,7 +88,7 @@
         <div style="display: flex; justify-content: center">
           <h1 style="font-size: 5rem">Our solution</h1>
         </div>
-        <hr />
+
         <div style="display: flex; justify-content: left">
           <h1 style="margin-left: 200px">
             3 POS machines, countless possibilities.
@@ -142,7 +125,7 @@
         display: flex;
         justify-content: center;
         gap: 10px;
-        background-color: antiquewhite;
+        background-color: rgb(0, 0, 0);
       "
     >
       <div style="display: flex; justify-content: center; gap: 5px">

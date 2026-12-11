@@ -1,8 +1,79 @@
+.site-header {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr 2fr;
+  align-items: center;
+  gap: 1rem;
+  margin: 10px;
+  padding: 1rem 2rem;
+  background-color: rgb(0, 0, 0);
+  position: sticky;
+  top: 0px;
+}
+
+.logo {
+  margin: 0;
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+  font-size: 4rem;
+}
+
+.tagline {
+  margin: 0;
+  font-family: "Google Sans", sans-serif;
+}
+
+.nav-buttons {
+  justify-self: end; /* pushes buttons to the right */
+  display: flex;
+  gap: 1rem;
+}
+
 .headbutt {
-  border: 20px;
-  padding: 2%;
+  padding: 10px 20px;
+  border-radius: 999px; /* pill shape */
   background-color: burlywood;
+  color: black;
+  font-family: "Google Sans", sans-serif;
+  text-decoration: none; /* removes underline */
+  white-space: nowrap; /* keeps text on one line */
+}
+
+#wwd {
+  font-family: Verdana;
+  font-weight: 500;
+  width: 350px;
+}
+
+#par1 {
+  border: 2px solid hsla(32, 93%, 11%, 0.46);
+  border-radius: 10px;
+  padding: 10px;
+  background-image: linear-gradient(
+    hsla(0, 0%, 0%, 0.867),
+    hsla(0, 50%, 41%, 0.297)
+  );
+  width: 350px;
   font-family: Google Sans;
-  font-size: 1rem;
-  border-radius: 20px;
+}
+
+#pngpos {
+  display: flex;
+  margin-top: 120px;
+}
+
+#MVP {
+  display: flex;
+  justify-content: center;
+}
+
+#natlang {
+  display: inline-block;
+  border: 3px solid hsl(34, 25%, 51%);
+  border-radius: 999px; /* fully rounded ends, works at any height */
+  padding: 8px; /* space between text and border */
+  font-family: "Google Sans", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500; /* see note below */
+  line-height: 1.2;
+  white-space: nowrap;
+  width: max-content;
 }

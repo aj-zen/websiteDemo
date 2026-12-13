@@ -8,133 +8,97 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@700&family=Google+Sans:wght@400..700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="headfoot.css" />
   </head>
-  <body style="background-color: #1d1d1d; color: rgb(255, 241, 198)">
+  <body class="home">
     <header class="site-header">
       <h1 class="logo">JAVACO.</h1>
       <h3 class="tagline">The new wave of business software.</h3>
-      <nav class="nav-buttons" style="display: flex; justify-content: right">
+      <nav class="nav-buttons">
         <a href="login.html" class="headbutt">Book a Call</a>
         <a href="aboutus.html" class="headbutt">About Us</a>
         <a href="products.html" class="headbutt">Products</a>
       </nav>
     </header>
+
     <main>
-      <div id="MVP">
-        <div style="display: flex; flex-direction: column; margin-right: 50px;">
-          <h1 id="wwd">Business software, AI integrated.</h1>
-          <span id="natlang">
-            Natural-Language Reports
-          </span>
-          <p id="par1">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
-          suscipit incidunt mollitia aliquam cupiditate repellendus nulla unde,
-          ratione dicta tempora, laborum alias facilis. Distinctio
-          exercitationem quas provident cumque libero dolores.
+      <section class="row hero">
+        <div>
+          <h1>Business software, AI integrated.</h1>
+          <span id="natlang">Natural-Language Reports</span>
+          <p class="box">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium
+            suscipit incidunt mollitia aliquam cupiditate repellendus nulla
+            unde, ratione dicta tempora, laborum alias facilis. Distinctio
+            exercitationem quas provident cumque libero dolores.
           </p>
         </div>
-
-        <div id="pngpos">
-          <img src="images/SAMPLEPOS.png" height="150px" />
+        <div class="pos-image">
+          <img
+            src="images/SAMPLEPOS.png"
+            alt="Sample POS machine"
+            height="150"
+          />
         </div>
-        </div>
-        <br />
-        <h1 id="offer" style="display: flex; justify-content: center">
-          Financial Reports, all available in one chatbox.
-        </h1>
+      </section>
 
-        <div style="display: flex; justify-content: center">
-          <pre>
+      <section class="center">
+        <h1>Financial Reports, all available in one chatbox.</h1>
+        <p class="box">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Saepe, quod?
           Obcaecati alias sint veritatis dolor, accusamus facere voluptatem
           nesciunt asperiores hic dignissimos, iure eaque incidunt, tempore
           perspiciatis ipsam nobis nulla?
-          </pre>
-        </div>
-        <div
-          style="display: flex; justify-content: center; vertical-align: auto"
-        >
-          <img src="images/POSSAMPLE1.png" height="300px" /><br />
-        </div>
-        <br />
-        <br />
+        </p>
+        <img
+          src="images/POSSAMPLE1.png"
+          alt="POS software screen"
+          height="300"
+        />
+      </section>
 
-        <div
-          style="display: flex; justify-content: center; gap: 10px"
-          id="PROBLEMSECTION"
-        >
-          <div>
-            <h1>The problem every business owner faces</h1>
-            <br />
-            <pre>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
-            Quia atque facere quasi nam temporibus. Eaque temporibus atque, 
-            repellendus sunt repudiandae, minima accusantium veniam voluptatum,
-            possimus maxime illo nesciunt aspernatur culpa.</pre
-            >
-          </div>
-          <img src="images/FINANCIALREPORT.png" height="300px" />
+      <section class="row">
+        <div>
+          <h1>The problem every business owner faces</h1>
+          <p class="box">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia atque
+            facere quasi nam temporibus. Eaque temporibus atque, repellendus
+            sunt repudiandae, minima accusantium veniam voluptatum, possimus
+            maxime illo nesciunt aspernatur culpa.
+          </p>
         </div>
-        <div style="display: flex; justify-content: center">
-          <h1 style="font-size: 5rem">Our solution</h1>
-        </div>
+        <img
+          src="images/FINANCIALREPORT.png"
+          alt="Financial report sample"
+          height="300"
+        />
+      </section>
 
-        <div style="display: flex; justify-content: left">
-          <h1 style="margin-left: 200px">
-            3 POS machines, countless possibilities.
-          </h1>
-          <pre>
-            3 machines designed for portability, accessibility, 
-            and overall user experience optimized.
-            Catch up on your financial reports with a natural language report, 
-            all at the click of a chatbox.
-          </pre>
-          <br />
-        </div>
-        <div style="display: flex; justify-content: center">
-          <img src="images/image.png" height="150px" />
-        </div>
+      <h1 class="center big-title">Our solution</h1>
 
-        <div id="CTA" style="display: flex; justify-content: center">
-          <h2>Want to scale your business?</h2>
-          <br />
-        </div>
+      <section class="row machines">
+        <h1>3 POS machines, countless possibilities.</h1>
+        <p class="box">
+          3 machines designed for portability, accessibility, and overall user
+          experience optimized. Catch up on your financial reports with a
+          natural language report, all at the click of a chatbox.
+        </p>
+      </section>
 
-        <div style="display: flex; justify-content: center">
-          <button
-            style="padding: 10px; border-radius: 20px; border-width: 10px"
-          >
-            <a href="login.html"><h1>Book a call</h1></a>
-          </button>
-        </div>
-      </div>
-      <br />
+      <section class="center">
+        <img src="images/image.png" alt="The three POS machines" height="150" />
+        <h2>Want to scale your business?</h2>
+        <a href="login.html" class="cta">Book a call</a>
+      </section>
     </main>
-    <footer
-      style="
-        display: flex;
-        justify-content: center;
-        gap: 10px;
-        background-color: rgb(0, 0, 0);
-      "
-    >
-      <div style="display: flex; justify-content: center; gap: 5px">
-        <h2>JAVACO</h2>
-        <h6>2026</h6>
-        <br />
-      </div>
-      <br />
-      <h5>All rights reserved.</h5>
+
+    <footer>
+      <h2>JAVACO</h2>
+      <p>2026</p>
+      <p>All rights reserved.</p>
     </footer>
   </body>
 </html>

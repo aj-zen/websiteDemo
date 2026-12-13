@@ -1,3 +1,28 @@
+body.home {
+  background-color: #1d1d1d;
+  color: rgb(255, 241, 198);
+}
+
+/* Shared font for all h1s */
+h1 {
+  font-family: Verdana, sans-serif;
+  font-weight: 500;
+}
+
+/* Shared bordered box for paragraphs */
+.box {
+  max-width: 350px;
+  padding: 10px;
+  border: 2px solid hsla(32, 93%, 11%, 0.46);
+  border-radius: 10px;
+  background-image: linear-gradient(
+    hsla(0, 0%, 0%, 0.867),
+    hsla(0, 50%, 41%, 0.297)
+  );
+  font-family: "Google Sans", sans-serif;
+}
+
+/* Header */
 .site-header {
   display: grid;
   grid-template-columns: 0.5fr 1fr 2fr;
@@ -5,14 +30,15 @@
   gap: 1rem;
   margin: 10px;
   padding: 1rem 2rem;
-  background-color: rgb(0, 0, 0);
+  background-color: black;
   position: sticky;
-  top: 0px;
+  top: 0;
 }
 
 .logo {
   margin: 0;
   font-family: "Encode Sans Semi Expanded", sans-serif;
+  font-weight: 700;
   font-size: 4rem;
 }
 
@@ -22,58 +48,88 @@
 }
 
 .nav-buttons {
-  justify-self: end; /* pushes buttons to the right */
   display: flex;
+  justify-content: flex-end;
   gap: 1rem;
 }
 
 .headbutt {
   padding: 10px 20px;
-  border-radius: 999px; /* pill shape */
+  border-radius: 999px;
   background-color: burlywood;
   color: black;
   font-family: "Google Sans", sans-serif;
-  text-decoration: none; /* removes underline */
-  white-space: nowrap; /* keeps text on one line */
+  text-decoration: none;
+  white-space: nowrap;
 }
 
-#wwd {
-  font-family: Verdana;
-  font-weight: 500;
-  width: 350px;
-}
-
-#par1 {
-  border: 2px solid hsla(32, 93%, 11%, 0.46);
-  border-radius: 10px;
-  padding: 10px;
-  background-image: linear-gradient(
-    hsla(0, 0%, 0%, 0.867),
-    hsla(0, 50%, 41%, 0.297)
-  );
-  width: 350px;
-  font-family: Google Sans;
-}
-
-#pngpos {
-  display: flex;
-  margin-top: 120px;
-}
-
-#MVP {
+/* Layout helpers */
+.row {
   display: flex;
   justify-content: center;
+  gap: 10px;
+}
+
+.center {
+  text-align: center;
+}
+
+.center .box {
+  margin-inline: auto;
+}
+
+/* Hero */
+.hero {
+  gap: 50px;
+}
+
+.hero h1,
+.hero .box {
+  width: 350px;
+}
+
+.hero .pos-image {
+  margin-top: 120px;
 }
 
 #natlang {
   display: inline-block;
+  padding: 8px;
   border: 3px solid hsl(34, 25%, 51%);
-  border-radius: 999px; /* fully rounded ends, works at any height */
-  padding: 8px; /* space between text and border */
+  border-radius: 999px;
   font-family: "Google Sans", sans-serif;
   font-size: 0.8rem;
-  font-weight: 500; /* see note below */
-  line-height: 1.2;
+  font-weight: 500;
   white-space: nowrap;
-  width: max-content;
+}
+
+/* Sections */
+.big-title {
+  font-size: 5rem;
+}
+
+.machines {
+  justify-content: flex-start;
+  margin-left: 200px;
+}
+
+.cta {
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 20px;
+  background-color: burlywood;
+  color: black;
+  font-family: Verdana, sans-serif;
+  font-size: 2rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 10px;
+  background-color: black;
 }
